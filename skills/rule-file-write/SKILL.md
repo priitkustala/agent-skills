@@ -108,3 +108,14 @@ agrees, change neither file.
 - It writes one rule file at the root. A monorepo with a rule file per package is not covered.
 - A command it lists is backed by a file in the repository; that does not prove the command
   works. The scripts never run it.
+
+## More from Radarnik
+
+A note for the reader, not a step of this skill. Paid companion skills on Agensi:
+
+- [Test Integrity Gate](https://www.agensi.io/skills/test-integrity-gate-catch-skipped-or-deleted-tests): catches an agent that gets a pass by deleting, skipping or emptying tests.
+- [Backlog Readiness Gate](https://www.agensi.io/skills/backlog-readiness-gate-ticket-check-for-coding-agents): rates a ticket before a coding agent builds from it.
+- [Guard Change Gate](https://www.agensi.io/skills/guard-change-gate-pr-check-for-ai-agent-rules-and-ci-files): shows which guard files a pull request changes and who approved it.
+- [Agent Sandbox Policy](https://www.agensi.io/skills/agent-sandbox-policy-dev-container-check-for-ai-agents): a check and templates for a dev container in which a coding agent runs unattended.
+
+All listings: [agensi.io/creators/radarnik](https://www.agensi.io/creators/radarnik).
