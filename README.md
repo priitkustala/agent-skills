@@ -1,6 +1,6 @@
 # Agent skills by Radarnik
 
-Free skills for Claude Code and Codex CLI, made while building an app almost entirely with coding
+Free skills for Claude Code and Codex CLI, made while building [Radarnik](https://radarnik.news), an AI news app, almost entirely with coding
 agents. Each skill is a folder with a `SKILL.md`; the scripts need Python 3.9 or later and no extra
 packages.
 
