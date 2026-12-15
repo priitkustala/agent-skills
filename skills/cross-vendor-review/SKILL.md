@@ -5,7 +5,7 @@ description: Have a model of the OTHER vendor review a finished change (a branch
 
 # cross-vendor-review
 
-Made for and used in building [Radarnik](https://radarnik.news), an AI news app written almost entirely by coding agents.
+Made for and used in building [Radarnik](https://radarnik.news), an AI news app written entirely by coding agents.
 
 Have the other vendor's model review a finished change, against a rubric, before the merge.
 One command does it and writes a findings file whose header says who wrote the change, who
