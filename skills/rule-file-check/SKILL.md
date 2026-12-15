@@ -5,7 +5,7 @@ description: Check a repository's rule file for coding agents (AGENTS.md, with C
 
 # rule-file-check
 
-Made for and used in building [Radarnik](https://radarnik.news), an AI news app written almost entirely by coding agents.
+Made for and used in building [Radarnik](https://radarnik.news), an AI news app written entirely by coding agents.
 
 Runs one check script on AGENTS.md and the CLAUDE.md beside it, reports what it finds and says
 how to repair each finding. It changes no file unless the person asks for the repair.
