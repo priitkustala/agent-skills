@@ -5,7 +5,7 @@ description: Write or update the rule file for coding agents in a repository, AG
 
 # rule-file-write
 
-Made for and used in building [Radarnik](https://radarnik.news), an AI news app written almost entirely by coding agents.
+Made for and used in building [Radarnik](https://radarnik.news), an AI news app written entirely by coding agents.
 
 Writes AGENTS.md, the one rule file that both Claude Code and Codex CLI follow, from evidence the
 repository holds. Codex CLI reads AGENTS.md by itself; Claude Code reads CLAUDE.md, so CLAUDE.md
